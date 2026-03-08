@@ -6,8 +6,8 @@ export const INITIAL_USERS = [
 
 export const INITIAL_DEPARTMENTS = [
   { id: 1, name: 'Cardiology', head: 'Dr. Sarah Smith', staff: 12 },
-  { id: 2, name: 'Pediatrics', head: 'Dr. Mike Ross', staff: 8 },
-  { id: 3, name: 'Emergency', head: 'Dr. Lisa Wong', staff: 25 },
+  { id: 2, name: 'General Medicine', head: 'Dr. Sarah Smith', staff: 8 },
+  { id: 3, name: 'Emergency', head: 'Dr. Sarah Smith', staff: 25 },
 ];
 
 export const INITIAL_PATIENTS = [
